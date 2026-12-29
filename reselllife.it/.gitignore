@@ -1,0 +1,36 @@
+# Dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# Testing
+/coverage
+
+# Next.js
+/.next/
+/out/
+
+# Production
+/build
+
+# Misc
+.DS_Store
+*.pem
+*.log
+
+# Env files (keep example template)
+.env*
+!/.env.local.example
+
+# Vercel & TypeScript
+.vercel
+*.tsbuildinfo
+next-env.d.ts
+
+# Raw unused video dumps (keep active site media tracked)
+public/videos/drive/
